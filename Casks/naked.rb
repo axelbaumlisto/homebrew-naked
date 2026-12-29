@@ -7,6 +7,7 @@ cask "naked" do
   name "naked"
   desc "Terminal and tmux client for remote hosts"
   homepage "https://github.com/axelbaumlisto/naked"
+  auto_updates true
 
   livecheck do
     url "https://github.com/axelbaumlisto/naked/releases"
